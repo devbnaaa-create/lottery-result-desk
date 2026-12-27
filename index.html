@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b22">
+<title>Lottery Result Desk | Nagaland &amp; Sikkim</title>
+<style>
+:root{--forest:#102b22;--forest2:#194333;--lime:#c9e7a3;--gold:#e6bd70;--paper:#f4f5ef;--ink:#17251e;--muted:#68766e;--line:#dfe5dc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+a{color:inherit}.shell{max-width:1080px;margin:auto;padding:0 22px 110px}
+.topbar{background:var(--forest);color:#fff}
+.topinner{max-width:1080px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-size:15px;font-weight:800;letter-spacing:.11em}.logo span{color:var(--lime)}
+.toplinks{display:flex;align-items:center;gap:20px;font-size:13px;color:#d4e0d7}.toplinks a{text-decoration:none}
+.top-wa{background:#20a65a;color:white;padding:9px 15px;border-radius:999px;font-weight:800;white-space:nowrap}
+.hero{margin:28px 0 20px;background:var(--forest);color:white;border-radius:18px;padding:clamp(24px,5vw,46px);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff18;border-radius:50%;right:-75px;top:-115px;box-shadow:0 0 0 34px #ffffff08,0 0 0 68px #ffffff06}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);font-weight:800}
+.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.035em;margin:11px 0 12px;max-width:660px}
+.hero p{color:#d1ded5;max-width:620px;margin:0 0 22px}
+.hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:9px;padding:13px 18px;text-decoration:none;font-weight:800;font-size:14px}
+.btn-wa{background:#20a65a;color:#fff;box-shadow:0 5px 0 #11733d;animation:pulse 1.7s ease-in-out infinite}
+.btn-light{background:#fff;color:var(--forest)}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.075)}}
+.trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 28px}
+.trust-item{display:flex;align-items:center;gap:11px;background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px}
+.trust-icon{display:grid;place-items:center;flex:0 0 31px;height:31px;border-radius:50%;background:#edf4e8;color:var(--forest2);font-weight:900}
+.trust-item strong{display:block;font-size:12px;color:var(--forest)}
+.trust-item small{display:block;font-size:11px;color:var(--muted);line-height:1.35;margin-top:2px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:29px 0 13px}
+.section-head h2{font-size:21px;letter-spacing:-.02em;margin:0}
+.section-head p{margin:0;color:var(--muted);font-size:12px}
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.result-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:21px;box-shadow:0 4px 16px #142b1d08}
+.result-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{font-size:10px;font-weight:900;letter-spacing:.12em;color:var(--forest2);background:#edf4e8;padding:6px 9px;border-radius:5px}
+.result-card h3{font-size:22px;margin:13px 0 4px;letter-spacing:-.025em}
+.result-card p{margin:0;color:var(--muted);font-size:13px}
+.result-link{display:inline-flex;margin-top:17px;padding:10px 13px;background:var(--forest2);color:#fff;text-decoration:none;border-radius:7px;font-weight:750;font-size:13px}
+.result-link:hover{background:#285b43}
+.schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.time-card{background:#fff;border:1px solid var(--line);border-radius:11px;padding:17px}
+.time-card .time{font-size:25px;font-weight:850;color:var(--forest);letter-spacing:-.04em}
+.time-card h3{font-size:14px;margin:4px 0}.time-card p{font-size:12px;color:var(--muted);margin:0}
+.join-strip{margin-top:26px;background:#e8f1e6;border:1px solid #d5e4d2;border-radius:13px;padding:19px 21px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.join-strip h2{font-size:18px;margin:0 0 3px}.join-strip p{margin:0;color:#5f7064;font-size:13px}
+.info{margin-top:28px;border-top:1px solid var(--line);padding:19px 2px 0;color:var(--muted);font-size:12px}
+.info strong{color:#34483b}.foot{padding:18px 0 4px;color:#879188;text-align:center;font-size:11px}
+.bottom-join{position:fixed;z-index:5;bottom:14px;left:50%;transform:translateX(-50%);width:min(92vw,430px)}
+.bottom-join .btn{width:100%;border-radius:999px;padding:15px 20px;box-shadow:0 8px 25px #102b2240}
+@media(max-width:700px){.trust-row{grid-template-columns:1fr}.toplinks>a:not(.top-wa){display:none}.result-grid{grid-template-columns:1fr}.schedule{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.join-strip{align-items:flex-start;flex-direction:column}.hero{margin-top:17px}.shell{padding-left:15px;padding-right:15px}}
+@media(prefers-reduced-motion:reduce){.btn-wa{animation:none}}
+
+.draw-message{display:inline-block;margin-top:12px;padding:9px 12px;border-radius:8px;
+background:#edf5e9;color:var(--forest2);font-size:12px;font-weight:800;text-decoration:none;
+border:1px solid #d7e7d1;transition:transform .2s,background .2s}
+.draw-message:hover{background:#e1efda;transform:translateY(-1px)}
+
+
+.btn-wa,.top-wa,.draw-message{font-size:1.12em;font-weight:700;animation:waPulse 2s ease-in-out infinite} @keyframes waPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}} @media(prefers-reduced-motion:reduce){.btn-wa,.top-wa,.draw-message{animation:none}}
+
+/* Responsive, prominent WhatsApp actions */
+.btn-wa,.top-wa,.draw-message{animation:attentionPulse 1.35s ease-in-out infinite;transform-origin:center;position:relative;z-index:1}
+.btn-wa{background:#128c48;color:#fff;box-shadow:0 5px 0 #086b35,0 0 0 0 #25d36655;min-height:54px;font-size:17px}
+.hero-actions{padding:8px 12px 12px 4px}
+.top-wa{display:inline-flex;padding:10px 15px;background:#128c48;color:white}
+.draw-message{display:flex;align-items:center;justify-content:center;text-align:center;background:#128c48;color:white;border:0;padding:13px 10px;min-height:52px;font-size:14px;line-height:1.35;box-shadow:0 3px 0 #086b35;margin-top:15px}
+.draw-message:hover{background:#08783b;transform:none}
+.time-card{padding:20px 22px 24px;overflow:visible}
+.bottom-join{bottom:max(16px,env(safe-area-inset-bottom));width:min(88vw,440px)}
+.bottom-join .btn{min-height:58px;font-size:18px}
+.shell{padding-bottom:130px}
+@keyframes attentionPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.10)}}
+@media(max-width:700px){.topinner{padding:12px 15px;gap:8px}.logo{font-size:12px;letter-spacing:.04em}.top-wa{font-size:12px;padding:9px 10px}.hero-actions{padding:8px 8px 12px}.hero-actions .btn{width:100%}.time-card{margin:3px 5px}.join-strip{padding:20px 24px}.join-strip .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.btn-wa,.top-wa,.draw-message{animation:none!important}}
+
+/* Final mobile and accessibility polish */
+body{background:#f5f7f2} .topbar{border-bottom:1px solid #ffffff20}
+.hero{background:linear-gradient(125deg,#102b22,#24563e);box-shadow:0 10px 30px #102b2218}
+.result-card,.time-card,.trust-item{box-shadow:0 4px 14px #183b2110}
+.time-card{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.time-card .draw-message{width:100%;margin-top:auto}
+.time-card p{margin-bottom:14px}
+.btn-wa,.top-wa,.draw-message{animation:gentleBounce 1.2s ease-in-out infinite;transform-origin:center}
+@keyframes gentleBounce{0%,100%{transform:translateY(0) scale(1)}45%{transform:translateY(-4px) scale(1.045)}65%{transform:translateY(-2px) scale(1.025)}}
+a:focus-visible{outline:3px solid #e6bd70;outline-offset:4px}
+.bottom-join{filter:drop-shadow(0 5px 10px #102b2230)}
+@media(max-width:700px){.hero{padding:24px 20px}.trust-row{gap:8px}.trust-item{padding:11px 13px}.time-card{margin:0;padding:18px}.schedule{gap:14px}.bottom-join{width:88vw}.hero h1{font-size:32px}.result-card{padding:18px}.section-head{gap:3px}}
+@media(prefers-reduced-motion:reduce){.btn-wa,.top-wa,.draw-message{animation:none!important}html{scroll-behavior:auto}}
+
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topinner">
+  <div class="logo">LOTTERY <span>RESULT DESK</span></div>
+  <nav class="toplinks"><a href="#results">Results</a><a href="#timings">Draw timings</a><a class="top-wa" href="https://wa.me/917878150430?text=Hello%2C%20please%20send%20me%20lottery%20result%20updates." target="_blank" rel="noopener">Join WhatsApp ↗</a></nav>
+</div></div>
+<div class="shell">
+<main>
+<section class="hero">
+  <div class="eyebrow">Nagaland &amp; Sikkim · Result information</div>
+  <h1>Results, draw timings<br>and daily updates.</h1>
+  <p>A straightforward place to find official result pages and lottery draw information. Use the official links below to verify published results, or message us for page guidance and update enquiries.</p>
+  <div class="hero-actions">
+    <a class="btn btn-wa" href="https://wa.me/917878150430?text=Hello%2C%20I%20want%20to%20join%20lottery%20result%20updates." target="_blank" rel="noopener">✆ Join WhatsApp Updates</a>
+    
+  </div>
+</section>
+
+<section class="trust-row" aria-label="About this information desk">
+  <article class="trust-item"><span class="trust-icon">✓</span><div><strong>Clear source links</strong><small>Official portals linked for verification</small></div></article>
+  <article class="trust-item"><span class="trust-icon">◎</span><div><strong>Independent information desk</strong><small>Trusted Updates • Clear Information • Dedicated Support</small></div></article>
+  <article class="trust-item"><span class="trust-icon">↗</span><div><strong>Direct WhatsApp support</strong><small>Ask about updates and result pages</small></div></article>
+</section>
+
+<section id="results">
+  <div class="section-head"><h2>Latest result links</h2><p>Check the official source for the latest published draw.</p></div>
+  <div class="result-grid">
+    <article class="result-card">
+      <div class="result-top"><span class="tag">NAGALAND</span><span class="tag">OFFICIAL SOURCE</span></div>
+      <h3>Nagaland Lottery</h3>
+      <p>Find published result notices and gazettes for the relevant draw.</p>
+      <a class="result-link" href="https://www.nagalandlotteries.com/" target="_blank" rel="noopener">Open official results ↗</a>
+    </article>
+    <article class="result-card">
+      <div class="result-top"><span class="tag">SIKKIM</span><span class="tag">OFFICIAL SOURCE</span></div>
+      <h3>Sikkim Lottery</h3>
+      <p>Visit the Sikkim government information portal for available result updates.</p>
+      <a class="result-link" href="https://ipr.sikkim.gov.in/" target="_blank" rel="noopener">Open official portal ↗</a>
+    </article>
+  </div>
+</section>
+
+<section id="timings">
+  <div class="section-head"><h2>Regular draw timings</h2><p>Timings may change; verify with the official notice.</p></div>
+  <div class="schedule">
+    <article class="time-card"><span class="tag">NAGALAND</span><div class="time">1:00 PM</div><h3>Dear 1 PM Weekly Scheme</h3><p>Usual listed draw time</p><a class="draw-message" href="https://wa.me/917878150430?text=Hello%2C%20I%20need%20number%20information%20for%20the%201%3A00%20PM%20Dear%201%20PM%20Weekly%20Scheme%20%28Nagaland%29%20draw.%20Please%20share%20details." target="_blank" rel="noopener">Need numbers for this draw? Message us on WhatsApp ↗</a></article>
+    <article class="time-card"><span class="tag">SIKKIM</span><div class="time">6:00 PM</div><h3>Dear Weekly Lottery</h3><p>Usual listed draw time</p><a class="draw-message" href="https://wa.me/917878150430?text=Hello%2C%20I%20need%20number%20information%20for%20the%206%3A00%20PM%20Dear%20Weekly%20Lottery%20%28Sikkim%29%20draw.%20Please%20share%20details." target="_blank" rel="noopener">Need numbers for this draw? Message us on WhatsApp ↗</a></article>
+    <article class="time-card"><span class="tag">NAGALAND</span><div class="time">8:00 PM</div><h3>Dear 8 PM Weekly Scheme</h3><p>Usual listed draw time</p><a class="draw-message" href="https://wa.me/917878150430?text=Hello%2C%20I%20need%20number%20information%20for%20the%208%3A00%20PM%20Dear%208%20PM%20Weekly%20Scheme%20%28Nagaland%29%20draw.%20Please%20share%20details." target="_blank" rel="noopener">Need numbers for this draw? Message us on WhatsApp ↗</a></article>
+  </div>
+</section>
+
+<section class="join-strip">
+  <div><h2>Get updates on WhatsApp</h2><p>For help finding result pages and general update enquiries, message our independent information desk.</p></div>
+  <a class="btn btn-wa" href="https://wa.me/917878150430?text=Hello%2C%20please%20share%20lottery%20result%20updates." target="_blank" rel="noopener">Chat with our team ↗</a>
+</section>
+
+<section class="info">
+  <strong>Important information:</strong> Lottery Result Desk is an independent information service. Result links are provided for reference and should be checked on the official portals. Lottery outcomes are random; predictions cannot guarantee a winning result. Follow applicable laws and age restrictions. Never pay an advance fee or share an OTP to claim a prize.
+</section>
+</main>
+<div class="foot">LOTTERY RESULT DESK · Independent information for Nagaland &amp; Sikkim</div>
+</div>
+<div class="bottom-join"><a class="btn btn-wa" href="https://wa.me/917878150430?text=Hello%2C%20I%20want%20lottery%20result%20updates." target="_blank" rel="noopener">✆ Chat on WhatsApp</a></div>
+</body></html>
